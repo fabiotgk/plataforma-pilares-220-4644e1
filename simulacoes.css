@@ -50,14 +50,14 @@
   .sim .pr { --pr-f: var(--sim-rotulo); }
   .sim .wa { --wa-f: var(--sim-texto); }
 
-  .sim :is(.bpo-tt, .dg-tt, .cu-tt, .pe-tt, .nr-tt, .jev-n, .fn-h, .pr-ped) > b,
+  .sim :is(.bpo-tt, .dg-tt, .cu-tt, .pe-tt, .nr-tt, .decisao-n, .fn-h, .pr-ped) > b,
   .sim .pr-ped > div > b {
     font-size: var(--sim-titulo-painel);
   }
 
   .sim :is(.bpo-tt, .dg-tt, .cu-tt, .pe-tt, .nr-tt) > small,
   .sim :is(.bpo-kpi, .pe-kpi) > span,
-  .sim :is(.nr-dh, .nr-leg, .dn, .ct-leg, .jev-pq) {
+  .sim :is(.nr-dh, .nr-leg, .dn, .ct-leg, .decisao-pq) {
     font-size: var(--sim-rotulo);
   }
 
@@ -67,7 +67,7 @@
   }
 
   .sim :is(.dg-esp, .bpo-esp, .bpo-fim, .cu-esp, .pe-esp, .ct-dica, .pr-dica,
-            .jev-vazio, .mk-natx, .jev-q span, .cu-fim p, .pe-fim p, .nr-fim p, .mk-fim p) {
+            .decisao-vazio, .mk-natx, .decisao-q span, .cu-fim p, .pe-fim p, .nr-fim p, .mk-fim p) {
     font-size: var(--sim-texto);
     font-weight: 450;
     line-height: 1.28;
