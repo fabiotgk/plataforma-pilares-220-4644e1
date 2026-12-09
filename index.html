@@ -2946,10 +2946,18 @@ background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/sv
 .portrait[data-person="vinicius-sales"]{--coluna:4;--linha:4}
 .portrait[data-person="vitor-montagens"]{--coluna:4;--linha:1}
 .portrait[data-person="wagner-sena"]{--coluna:5;--linha:4}
-</style></head><body>
+</style>
+<link rel="stylesheet" href="telao.css">
+<link rel="stylesheet" href="simulacoes.css">
+<link rel="stylesheet" href="capturas.css">
+</head><body>
 <div class="progress" id="prog"></div>
 <div class="topbar"><div class="wm"><img src="img/logo-grupo-220.svg" alt="Grupo 220"></div>
-<div class="kicker-top"><span class="lbl" id="sec"></span><span class="counter"><b id="cur">01</b> / <span id="tot">00</span></span><button class="fsbtn" id="fs" title="Tela cheia (F)" aria-label="Tela cheia">&#x26F6;</button></div></div>
+<div class="kicker-top"><span class="lbl" id="sec"></span><span class="counter"><b id="cur">01</b> / <span id="tot">00</span></span><div id="slide-zoom" role="group" aria-label="Zoom do slide">
+<button type="button" data-zoom-out aria-label="Diminuir zoom do slide" title="Diminuir zoom (−)" disabled>−</button>
+<button type="button" data-zoom-reset aria-label="Restaurar zoom do slide para 100%" title="Restaurar zoom (0)">100%</button>
+<button type="button" data-zoom-in aria-label="Aumentar zoom do slide" title="Aumentar zoom (+)">+</button>
+</div><button class="fsbtn" id="fs" title="Tela cheia (F)" aria-label="Tela cheia">&#x26F6;</button></div></div>
 <div class="deck" id="deck">
 <section class="slide cover active" data-sec="A plataforma" data-sim="capa"><div class="bg-glow glow-a"></div><div class="vign"></div><div class="badge anim" style="--d:60"><span class="sep"></span> Planejamento Estratégico · Business 220</div>
 <h1 class="anim" style="--d:200">Não existe gestão <span class="grad-text">sem dados.</span></h1>
@@ -3647,7 +3655,7 @@ background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/sv
  <div class="cu-voo"></div>
 </div><div class="pnum">36</div></section>
 <section class="slide alav" data-sec="As 7 alavancas"><div class="bg-glow glow-a"></div><div class="vign"></div><div class="kicker anim" style="--d:40">As 7 alavancas</div><h2 class="anim" style="--d:120">Cada alavanca tem <span class="gold">ferramenta para puxar</span></h2>
-<div class="map" style="height:60vh"><svg><line data-step="1" x1="50%" y1="50%" x2="50.0%" y2="10.0%"/><line data-step="2" x1="50%" y1="50%" x2="78.9%" y2="25.1%"/><line data-step="3" x1="50%" y1="50%" x2="86.1%" y2="58.9%"/><line data-step="4" x1="50%" y1="50%" x2="66.1%" y2="86.0%"/><line data-step="5" x1="50%" y1="50%" x2="33.9%" y2="86.0%"/><line data-step="6" x1="50%" y1="50%" x2="13.9%" y2="58.9%"/><line data-step="7" x1="50%" y1="50%" x2="21.1%" y2="25.1%"/></svg><div class="hubw"><div class="hub anim" style="--d:300">Plataforma<br>Business 220</div></div><div class="np" style="left:50.0%;top:10.0%"><div class="node st" data-step="1"><span class="no">ALAVANCA 1</span><div class="nm">Geração de Demanda</div><div class="fe">Funil do Instagram · postagens · captação no CRM</div></div></div><div class="np" style="left:78.9%;top:25.1%"><div class="node st" data-step="2"><span class="no">ALAVANCA 2</span><div class="nm">Estrutura Comercial</div><div class="fe">Funis · propostas · agentes de IA · metas</div></div></div><div class="np" style="left:86.1%;top:58.9%"><div class="node st" data-step="3"><span class="no">ALAVANCA 3</span><div class="nm">Eficiência Operacional</div><div class="fe">Processos · checklists · PCP · controladoria</div></div></div><div class="np" style="left:66.1%;top:86.0%"><div class="node st" data-step="4"><span class="no">ALAVANCA 4</span><div class="nm">Time e Líderes</div><div class="fe">9-box · PDI · 1:1 · avaliações · carreira</div></div></div><div class="np" style="left:33.9%;top:86.0%"><div class="node st" data-step="5"><span class="no">ALAVANCA 5</span><div class="nm">Expansão de Mercado</div><div class="fe">Análise de mercado · concorrentes · tendências</div></div></div><div class="np" style="left:13.9%;top:58.9%"><div class="node st" data-step="6"><span class="no">ALAVANCA 6</span><div class="nm">Investimentos e M&amp;A</div><div class="fe">DRE · fluxo de caixa · números prontos para o sócio</div></div></div><div class="np" style="left:21.1%;top:25.1%"><div class="node st" data-step="7"><span class="no">ALAVANCA 7</span><div class="nm">Produto e Inovação</div><div class="fe">Posicionamento · roteiro de marca · catálogo</div></div></div></div><div class="pnum">37</div></section>
+<div class="map" style="height:60vh"><svg><line data-step="1" x1="50%" y1="50%" x2="50%" y2="16.67%"/><line data-step="2" x1="50%" y1="50%" x2="83.33%" y2="16.67%"/><line data-step="3" x1="50%" y1="50%" x2="83.33%" y2="50%"/><line data-step="4" x1="50%" y1="50%" x2="83.33%" y2="83.33%"/><line data-step="5" x1="50%" y1="50%" x2="16.67%" y2="83.33%"/><line data-step="6" x1="50%" y1="50%" x2="16.67%" y2="50%"/><line data-step="7" x1="50%" y1="50%" x2="16.67%" y2="16.67%"/></svg><div class="hubw"><div class="hub anim" style="--d:300">Plataforma<br>Business 220</div></div><div class="np" style="left:50.0%;top:10.0%"><div class="node st" data-step="1"><span class="no">ALAVANCA 1</span><div class="nm">Geração de Demanda</div><div class="fe">Funil do Instagram · postagens · captação no CRM</div></div></div><div class="np" style="left:78.9%;top:25.1%"><div class="node st" data-step="2"><span class="no">ALAVANCA 2</span><div class="nm">Estrutura Comercial</div><div class="fe">Funis · propostas · agentes de IA · metas</div></div></div><div class="np" style="left:86.1%;top:58.9%"><div class="node st" data-step="3"><span class="no">ALAVANCA 3</span><div class="nm">Eficiência Operacional</div><div class="fe">Processos · checklists · PCP · controladoria</div></div></div><div class="np" style="left:66.1%;top:86.0%"><div class="node st" data-step="4"><span class="no">ALAVANCA 4</span><div class="nm">Time e Líderes</div><div class="fe">9-box · PDI · 1:1 · avaliações · carreira</div></div></div><div class="np" style="left:33.9%;top:86.0%"><div class="node st" data-step="5"><span class="no">ALAVANCA 5</span><div class="nm">Expansão de Mercado</div><div class="fe">Análise de mercado · concorrentes · tendências</div></div></div><div class="np" style="left:13.9%;top:58.9%"><div class="node st" data-step="6"><span class="no">ALAVANCA 6</span><div class="nm">Investimentos e M&amp;A</div><div class="fe">DRE · fluxo de caixa · números prontos para o sócio</div></div></div><div class="np" style="left:21.1%;top:25.1%"><div class="node st" data-step="7"><span class="no">ALAVANCA 7</span><div class="nm">Produto e Inovação</div><div class="fe">Posicionamento · roteiro de marca · catálogo</div></div></div></div><div class="pnum">37</div></section>
 <section class="slide " data-sec="Inteligência artificial"><div class="bg-glow glow-a"></div><div class="vign"></div><div class="kicker anim" style="--d:40">IA em cada pilar</div><h2 class="anim" style="--d:120">A IA adianta o trabalho. <span class="gold">Quem decide é a pessoa.</span></h2>
 <div class="cards">
 <div class="card st" data-step="1"><div class="meta">Financeiro</div><h3>Lê os documentos</h3><p>Extrato, PDF, planilha ou foto: <b>identifica tipo e período</b>, extrai receitas e despesas e sugere a classificação na DRE.</p></div>
@@ -3726,15 +3734,17 @@ background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/sv
 <div class="edge l"></div><div class="edge r"></div>
 <div class="hint"><kbd>←</kbd><kbd>→</kbd> avançar · <kbd>F</kbd> tela cheia</div>
 <div class="navb"><button id="bp" aria-label="Anterior">&#8592;</button><button id="bn" aria-label="Próximo">&#8594;</button></div>
+<div class="zoom-instrucao">Arraste para mover · 0 para restaurar</div>
+<script src="telao.js"></script>
 <script>(function(){
 function pt(v,t){
   var svg=v.querySelector('svg'),p=v.querySelector('path.rota'),L=p.getTotalLength(),m=svg.getScreenCTM(),r=v.getBoundingClientRect();
   var a=p.getPointAtLength(t*L),sp=svg.createSVGPoint();sp.x=a.x;sp.y=a.y;sp=sp.matrixTransform(m);
-  return {x:sp.x-r.left,y:sp.y-r.top};
+  return {x:(sp.x-r.left)/telao.scale,y:(sp.y-r.top)/telao.scale};
 }
 function pos(v){
   var svg=v.querySelector('svg');if(!svg.getScreenCTM())return;
-  [].forEach.call(v.querySelectorAll('[data-t]'),function(e){var q=pt(v,+e.getAttribute('data-t'));e.style.left=q.x+'px';e.style.top=q.y+'px'});
+  [].forEach.call(v.querySelectorAll('[data-t]'),function(e){var q=pt(v,+e.getAttribute('data-t'));e.style.setProperty('--parada-x',q.x+'px');e.style.setProperty('--parada-y',q.y+'px')});
 }
 function place(v,t){
   var p=v.querySelector('path.rota'),L=p.getTotalLength();
@@ -3818,12 +3828,12 @@ SIMS.crm=function(s){
   // move o card para a etapa i: ele sobe, cruza o funil e pousa; os outros cards se ajeitam
   function mover(i){
     var its=[card].concat([].slice.call(board.querySelectorAll('.kc')));
-    var a=its.map(function(e){return e.getBoundingClientRect()});
+    var a=its.map(function(e){return telao.rect(e)});
     cols[i].querySelector('.kitems').prepend(card);
     alvo(i);contagem();
     if(board.scrollWidth>board.clientWidth&&board.scrollTo)board.scrollTo({left:cols[i].offsetLeft-board.offsetLeft-12,behavior:'smooth'});
     its.forEach(function(e,k){
-      var b=e.getBoundingClientRect(),dx=a[k].left-b.left,dy=a[k].top-b.top;
+      var b=telao.rect(e),dx=a[k].left-b.left,dy=a[k].top-b.top;
       if((!dx&&!dy)||!e.animate)return;
       if(e===card)e.animate([
         {transform:'translate('+dx+'px,'+dy+'px) scale(1)',boxShadow:'0 10px 26px rgba(0,0,0,.5),0 0 22px rgba(212,175,95,.28)'},
@@ -4101,7 +4111,7 @@ window.SIMS.contratacao=function(s){
   function rodape(txt){dica.classList.add('ct-troca');T(340,function(){dica.textContent=txt;dica.classList.remove('ct-troca')})}
   function chip(txt,cls){mc.textContent=txt;mc.className='ct-chip ct-mc'+(cls?' '+cls:'')}
   function titulo(txt){mt.textContent=txt}
-  function centro(e){var b=voo.getBoundingClientRect(),r=e.getBoundingClientRect();return [r.left+r.width/2-b.left,r.top+r.height/2-b.top,r]}
+  function centro(e){var b=telao.rect(voo),r=telao.rect(e);return [r.left+r.width/2-b.left,r.top+r.height/2-b.top,r]}
   var notaAtual=0;
   function medidor(v,ms){m1.style.strokeDashoffset=C*(1-v/100);H.contar(nota,notaAtual,v,ms||700);notaAtual=v}
   function faixa(v){return v>=80?'ct-alta':v>=60?'ct-media':''}
@@ -4116,7 +4126,7 @@ window.SIMS.contratacao=function(s){
   pdfs.forEach(function(p,j){
     var o=+p.getAttribute('data-o');
     T(t1+j*passo,function(){
-      var a=srcs[o].getBoundingClientRect(),b=p.getBoundingClientRect(),dx=a.left+a.width/2-(b.left+b.width/2),dy=a.top+a.height/2-(b.top+b.height/2);
+      var a=telao.rect(srcs[o]),b=telao.rect(p),dx=a.left+a.width/2-(b.left+b.width/2),dy=a.top+a.height/2-(b.top+b.height/2);
       srcs[o].classList.add('ct-on');cont[o]++;srcs[o].querySelector('b').textContent=cont[o];
       p.classList.add('ct-in');
       if(p.animate)p.animate([
@@ -4134,9 +4144,9 @@ window.SIMS.contratacao=function(s){
   var t3=t2+950;
   T(t3,function(){
     etapa(2);titulo('rodrigo-bastos-curriculo.pdf');chip('Ailiv lendo','ct-am');
-    var a=alvo.getBoundingClientRect();
+    var a=telao.rect(alvo);
     palco.className='ct-palco ct-p1';
-    var d=doc.getBoundingClientRect(),dx=a.left+a.width/2-(d.left+d.width/2),dy=a.top+a.height/2-(d.top+d.height/2);
+    var d=telao.rect(doc),dx=a.left+a.width/2-(d.left+d.width/2),dy=a.top+a.height/2-(d.top+d.height/2);
     if(doc.animate)doc.animate([{transform:'translate('+dx+'px,'+dy+'px) scale(.09)',opacity:.2},{transform:'none',opacity:1}],{duration:760,easing:'cubic-bezier(.16,1,.3,1)'});
     ficha.classList.add('ct-tem');
     rodape('A Ailiv compara cada trecho do currículo com o que a vaga pede.');
@@ -4314,7 +4324,7 @@ window.SIMS.cultura=function(s){
     var quando=t4+850+k*640,vi=+c.getAttribute('data-v'),alvo=vals[vi];
     T(quando,function(){c.classList.add('cu-on','cu-novo');T(1300,function(){c.classList.remove('cu-novo')})});
     T(quando+330,function(){
-      var b=voo.getBoundingClientRect(),o=c.querySelector('.cu-rv').getBoundingClientRect(),d=alvo.querySelector('.cu-vc b').getBoundingClientRect(),
+      var b=telao.rect(voo),o=telao.rect(c.querySelector('.cu-rv')),d=telao.rect(alvo.querySelector('.cu-vc b')),
           sx=o.left+o.width/2-b.left,sy=o.top+o.height/2-b.top,tx=d.left+d.width/2-b.left,ty=d.top+d.height/2-b.top,alt=60+(k%3)*26;
       if(!voo.animate)return;
       for(var r=0;r<3;r++){
@@ -4525,7 +4535,7 @@ window.SIMS.diagnostico=function(s){
   T(t3b,function(){apr.classList.add('dg-on');c2.textContent='aguardando o gestor';c2.className='dg-chip dg-c2 dg-am'});
   T(t3b+500,function(){cur.classList.add('dg-on')});
   T(t3b+800,function(){
-    var p=palco.getBoundingClientRect(),b=btn.getBoundingClientRect();
+    var p=telao.rect(palco),b=telao.rect(btn);
     cur.style.left=((b.left+b.width*.62-p.left)/p.width*100)+'%';cur.style.top=((b.top+b.height*.55-p.top)/p.height*100)+'%';
   });
   var t3c=t3b+2050;
@@ -4629,16 +4639,16 @@ window.SIMS.marketing=function(s){
 
   /* ---------- funil: o perfil anda ---------- */
   function mover(i,tag){
-    var a=lead.getBoundingClientRect();
+    var a=telao.rect(lead);
     cols.forEach(function(c){c.classList.remove('alvo')});cols[i].classList.add('alvo');
     cols[i].querySelector('.mk-slot').appendChild(lead);
     lead.querySelector('.mk-ltag').textContent=tag;
-    var b=lead.getBoundingClientRect();
+    var b=telao.rect(lead);
     if(lead.animate)lead.animate([{transform:'translate('+(a.left-b.left)+'px,'+(a.top-b.top)+'px) scale(1)',zIndex:9},{transform:'translate('+((a.left-b.left)*.45)+'px,'+((a.top-b.top)*.45-16)+'px) scale(1.07)',zIndex:9,offset:.5},{transform:'none',zIndex:9}],{duration:950,easing:'cubic-bezier(.45,.05,.25,1)'});
     bip(lead);
   }
   function voa(){
-    var o=q('.mk-dav').getBoundingClientRect(),slot=cols[0].querySelector('.mk-slot').getBoundingClientRect(),r=raiz.getBoundingClientRect();
+    var o=telao.rect(q('.mk-dav')),slot=telao.rect(cols[0].querySelector('.mk-slot')),r=telao.rect(raiz);
     var g=el('div','mk-voo','<span>'+gente[0].f+'</span><b>@paes.obras</b>');
     g.style.left=(o.left-r.left)+'px';g.style.top=(o.top-r.top)+'px';raiz.appendChild(g);
     var dx=slot.left-o.left+8,dy=slot.top-o.top+8;
@@ -4762,7 +4772,7 @@ window.SIMS.mentoria=function(s){
   raiz.offsetWidth;
 
   /* ---- utilitários ---- */
-  function centro(e){var r=e.getBoundingClientRect(),b=raiz.getBoundingClientRect();return {x:r.left-b.left+r.width/2,y:r.top-b.top+r.height/2,w:r.width}}
+  function centro(e){var r=telao.rect(e),b=telao.rect(raiz);return {x:r.left-b.left+r.width/2,y:r.top-b.top+r.height/2,w:r.width}}
   /* um rótulo voa de um ponto a outro em arco */
   function voa(txt,cls,de,para,ms,fim){
     var c=H.el('div','me-chip'+(cls?' '+cls:''),txt);voo.appendChild(c);
@@ -4894,7 +4904,7 @@ window.SIMS.nr1=function(s){
 
   function etapa(i,fim){etapas.forEach(function(e,k){e.classList.toggle('nr-on',k<=i);e.classList.toggle('nr-feito',k<i);e.classList.toggle('nr-cur',k===i&&!fim);e.classList.toggle('nr-fim-ok',!!fim&&k===etapas.length-1)})}
   function estado(txt,cls){st.textContent=txt;st.className='nr-st'+(cls?' '+cls:'')}
-  function centro(e){var b=voo.getBoundingClientRect(),r=e.getBoundingClientRect();return [r.left+r.width/2-b.left,r.top+r.height/2-b.top]}
+  function centro(e){var b=telao.rect(voo),r=telao.rect(e);return [r.left+r.width/2-b.left,r.top+r.height/2-b.top]}
   function voa(de,para,ms,cls,alt,fim){
     var dot=H.el('i','nr-dot'+(cls?' '+cls:''));voo.appendChild(dot);
     if(!dot.animate){dot.remove();if(fim)fim();return}
@@ -5086,9 +5096,9 @@ window.SIMS.pessoas=function(s){
   for(var j=0;j<N;j++)(function(j){
     var a=avs[(j*29+5)%N]; // ordem embaralhada e fixa
     T(t0+j*passo,function(){
-      var r0=a.getBoundingClientRect(),v=vagas[a.getAttribute('data-i')];
+      var r0=telao.rect(a),v=vagas[a.getAttribute('data-i')];
       por(a,v[0],v[1]);
-      var r1=a.getBoundingClientRect(),dx=r0.left-r1.left,dy=r0.top-r1.top;
+      var r1=telao.rect(a),dx=r0.left-r1.left,dy=r0.top-r1.top;
       if(a.animate)a.animate([
         {transform:'translate('+dx+'px,'+dy+'px) scale(1)'},
         {transform:'translate('+dx*.5+'px,'+(dy*.5-26)+'px) scale(1.45)',offset:.45},
@@ -5132,7 +5142,7 @@ window.SIMS.pessoas=function(s){
     var a=avs[(m*31+11)%N],quando=t6+m*70+(m%3)*22;
     T(quando,function(){
       if(!a.animate)return;
-      var b=voo.getBoundingClientRect(),o=a.getBoundingClientRect(),d=rq.getBoundingClientRect(),
+      var b=telao.rect(voo),o=telao.rect(a),d=telao.rect(rq),
           sx=o.left+o.width/2-b.left,sy=o.top+o.height/2-b.top,tx=d.left+d.width/2-b.left,ty=d.top+d.height/2-b.top,
           alt=70+(m%5)*18,dot=H.el('i','pe-dot');
       voo.appendChild(dot);
@@ -5201,12 +5211,12 @@ window.SIMS.processos=function(s){
   }
   // o pedido voa até o ponto de parada (etapa, losango ou fim)
   function voa(dest,ms){
-    var a=tk.getBoundingClientRect(),tinha=tk.classList.contains('vis');
+    var a=telao.rect(tk),tinha=tk.classList.contains('vis');
     dest.querySelector('.pr-slot').appendChild(tk);
     tk.classList.add('vis');
     if(!tk.animate)return;
     if(!tinha){tk.animate([{opacity:0,transform:'translateY(-22px) scale(.6)'},{opacity:1,transform:'none'}],{duration:600,easing:'cubic-bezier(.2,.9,.25,1.3)'});return}
-    var b=tk.getBoundingClientRect(),dx=a.left-b.left,dy=a.top-b.top;
+    var b=telao.rect(tk),dx=a.left-b.left,dy=a.top-b.top;
     tk.animate([{transform:'translate('+dx+'px,'+dy+'px)'},
       {transform:'translate('+dx*.5+'px,'+(dy*.5-16)+'px) scale(1.18)',offset:.5},
       {transform:'none'}],{duration:ms||900,easing:'cubic-bezier(.45,.05,.2,1)'});
@@ -5341,7 +5351,7 @@ function zoomTo(s,z){
   var sp=step>0?s.querySelector('.spot[data-step="'+step+'"]'):null;
   if(!sp||mobile()){z.classList.remove('zoomed');z.style.transform='';z.style.setProperty('--s',1);return}
   var x=+sp.dataset.x,y=+sp.dataset.y,w=+sp.dataset.w,h=+sp.dataset.h;
-  var sc=Math.max(1,Math.min(78/w,78/h,2));
+  var sc=Math.max(1,Math.min(94/w,92/h,2.5));
   var cx=(x+w/2)/100*W, cy=(y+h/2)/100*H;
   var tx=W/2-cx*sc, ty=H/2-cy*sc;
   tx=Math.min(0,Math.max(W-W*sc,tx)); ty=Math.min(0,Math.max(H-H*sc,ty));
@@ -5352,6 +5362,7 @@ function zoomTo(s,z){
 function show(i,st){
   i=Math.max(0,Math.min(N-1,i));
   slides[idx].classList.remove('active');
+  if(idx!==i)telao.center();
   idx=i; step=st||0;
   var s=slides[idx];
   // reinicia passos ao entrar
@@ -5373,7 +5384,9 @@ function prev(){
   if(idx>0){show(idx-1,mobile()?0:Math.max(0,MAX[idx-1]))}
 }
 document.addEventListener('keydown',function(e){
+  if(e.defaultPrevented||e.ctrlKey||e.metaKey||e.altKey||document.querySelector('dialog[open]'))return;
   var k=e.key;
+  if((k==='Enter'||k===' ')&&e.target.closest('button,a,input,select,textarea'))return;
   if(k==='ArrowRight'||k==='ArrowDown'||k==='PageDown'||k===' '||k==='Enter'){e.preventDefault();next()}
   else if(k==='ArrowLeft'||k==='ArrowUp'||k==='PageUp'||k==='Backspace'){e.preventDefault();prev()}
   else if(k==='Home'){show(0,0)}
@@ -5390,9 +5403,17 @@ deck.addEventListener('click',function(e){
   if(n&&!mobile()){step=+n.getAttribute('data-step');applyStep()}
 });
 var tx0=null,ty0=null;
-document.addEventListener('touchstart',function(e){tx0=e.touches[0].clientX;ty0=e.touches[0].clientY},{passive:true});
+document.addEventListener('touchstart',function(e){
+  tx0=null;
+  if(telao.scale>1||document.querySelector('dialog[open]')||e.touches.length!==1)return;
+  for(var el=e.target;el&&el!==deck;el=el.parentElement){
+    if(el.scrollWidth>el.clientWidth+1&&/^(auto|scroll)$/.test(getComputedStyle(el).overflowX))return;
+  }
+  tx0=e.touches[0].clientX;ty0=e.touches[0].clientY;
+},{passive:true});
+document.addEventListener('touchcancel',function(){tx0=null},{passive:true});
 document.addEventListener('touchend',function(e){
-  if(tx0===null)return;var dx=e.changedTouches[0].clientX-tx0,dy=e.changedTouches[0].clientY-ty0;tx0=null;
+  if(tx0===null||document.querySelector('dialog[open]'))return;var dx=e.changedTouches[0].clientX-tx0,dy=e.changedTouches[0].clientY-ty0;tx0=null;
   if(Math.abs(dx)>60&&Math.abs(dx)>Math.abs(dy)*1.5){dx<0?next():prev()}
 },{passive:true});
 function fs(){
@@ -5406,4 +5427,4 @@ var h0=parseInt(location.hash.slice(1),10);
 slides[0].classList.remove('active');
 show(h0&&h0>=1&&h0<=N?h0-1:0,0);
 })();
-</script></body></html>
+</script><script src="capturas.js"></script></body></html>

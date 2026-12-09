@@ -1,0 +1,151 @@
+/* O roteiro e a explicação da cena são os dois níveis de leitura do telão. */
+@media screen and (min-width: 981px) {
+  .slide.sim {
+    --sim-margem: 4.5vw;
+    --sim-texto: clamp(15px, min(1.38vw, 2.4vh), 28px);
+    --sim-rotulo: clamp(13px, min(1.08vw, 1.95vh), 21px);
+    --sim-titulo-painel: clamp(17px, min(1.6vw, 2.95vh), 32px);
+    --muted: #c3ccdd;
+    --muted-2: #a5b3c9;
+    padding-inline: var(--sim-margem);
+  }
+
+  .slide.sim > .kicker {
+    margin: 0 0 .7vh;
+    font-size: var(--sim-rotulo);
+  }
+
+  .slide.sim > h2 {
+    margin: 0;
+    font-size: clamp(29px, min(3.35vw, 5.9vh), 68px);
+    line-height: 1.08;
+  }
+
+  .slide.sim > .sim-replay {
+    top: 8.7vh;
+    right: max(var(--sim-margem), 5.3vw);
+    padding: .32em .85em;
+    font-size: var(--sim-rotulo);
+  }
+
+  .sim :is(.bpo-etapas, .ct-etapas, .cu-etapas, .dg-etapas, .pe-etapas, .nr-etapas) {
+    margin-top: 1.35vh;
+  }
+
+  .sim :is(.bpo-etapa, .ct-etapa, .cu-etapa, .dg-etapa, .pe-etapa, .nr-etapa) {
+    gap: .55vw;
+    font-size: var(--sim-texto);
+  }
+
+  .sim :is(.bpo-etapa, .ct-etapa, .cu-etapa, .dg-etapa, .pe-etapa, .nr-etapa) > span {
+    font-size: var(--sim-rotulo);
+  }
+
+  .sim :is(.bpo-etapa, .ct-etapa, .cu-etapa, .dg-etapa, .pe-etapa, .nr-etapa)::after {
+    margin-inline: .4vw .8vw;
+  }
+
+  .sim .at { --af: var(--sim-rotulo); }
+  .sim :is(.mk, .me) { --mf: var(--sim-rotulo); }
+  .sim .pr { --pr-f: var(--sim-rotulo); }
+  .sim .wa { --wa-f: var(--sim-texto); }
+
+  .sim :is(.bpo-tt, .dg-tt, .cu-tt, .pe-tt, .nr-tt, .jev-n, .fn-h, .pr-ped) > b,
+  .sim .pr-ped > div > b {
+    font-size: var(--sim-titulo-painel);
+  }
+
+  .sim :is(.bpo-tt, .dg-tt, .cu-tt, .pe-tt, .nr-tt) > small,
+  .sim :is(.bpo-kpi, .pe-kpi) > span,
+  .sim :is(.nr-dh, .nr-leg, .dn, .ct-leg, .jev-pq) {
+    font-size: var(--sim-rotulo);
+  }
+
+  .sim :is(.bpo-kpi, .pe-kpi, .at-kpi) > span {
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+
+  .sim :is(.dg-esp, .bpo-esp, .bpo-fim, .cu-esp, .pe-esp, .ct-dica, .pr-dica,
+            .jev-vazio, .mk-natx, .jev-q span, .cu-fim p, .pe-fim p, .nr-fim p, .mk-fim p) {
+    font-size: var(--sim-texto);
+    font-weight: 450;
+    line-height: 1.28;
+  }
+
+  /* Os textos de encerramento ocupam a mesma faixa das dicas durante a animação. */
+  .sim :is(.cu-rod, .pe-rod, .nr-rod) {
+    min-height: max(8.5vh, 4.7em);
+    font-size: var(--sim-texto);
+  }
+
+  .sim .mk-rod { height: max(7.6vh, 3.7em); }
+  .sim .me-fim p { white-space: normal; }
+  .sim .me-fim { gap: 1.5vw; }
+}
+
+/* NR-1 e mentoria têm painéis simultâneos no telão e uma coluna no celular. */
+@media screen and (max-width: 980px) {
+  .sim :is(.me, .nr) {
+    display: flex;
+    flex: none;
+    flex-direction: column;
+    gap: 14px;
+  }
+
+  .sim .me { --mf: 13px; }
+  .sim .me-sala { height: clamp(390px, 72vh, 640px); }
+  .sim .me-ia { min-height: 460px; }
+  .sim .me-dir { min-height: 620px; }
+  .sim .me-rod { height: auto; display: grid; }
+  .sim :is(.me-lt, .me-fim) {
+    position: relative;
+    grid-area: 1 / 1;
+    flex-wrap: wrap;
+    padding: 12px;
+    gap: 10px;
+  }
+  .sim .me-dia { flex: 1 1 42%; }
+  .sim .me-fim p { white-space: normal; }
+  .sim .me-ff { flex-wrap: wrap; white-space: normal; }
+
+  .sim .nr-etapas { gap: 3px; }
+  .sim .nr-etapa { gap: 4px; }
+  .sim .nr-etapa::after { margin-inline: 2px; }
+  .sim .nr-etapa b { display: none; }
+  .sim .nr-etapa.nr-cur b { display: inline; white-space: normal; }
+
+  .sim .nr-esq { min-height: 400px; }
+  .sim .nr-mx {
+    grid-template-columns: 6.3em repeat(6, minmax(5em, 1fr));
+    overflow-x: auto;
+  }
+  .sim .nr-palco { min-height: 560px; }
+  .sim .nr-a0g { grid-template-columns: minmax(110px, .85fr) minmax(0, 1fr); }
+  .sim .nr-fone { max-width: 100%; height: auto; max-height: 360px; }
+  .sim .nr-nums { grid-template-columns: 1fr; gap: 4px; }
+  .sim .nr-num { display: flex; align-items: baseline; gap: 5px; }
+  .sim .nr-rod { min-height: 75px; }
+  .sim .nr-leg { flex-wrap: wrap; }
+
+  .sim :is(.pr-fhd, .cu-cab, .me-lab, .me-meta) {
+    flex-wrap: wrap;
+    row-gap: 5px;
+  }
+  .sim .pr-ped, .sim .pr-fhd { max-width: 100%; }
+  .sim :is(.pr-ped b, .pr-ped small, .cu-tt small, .me-lab) { white-space: normal; }
+  .sim .cu-st { max-width: 100%; white-space: normal; }
+  .sim .me-nm {
+    flex-wrap: wrap;
+    gap: 2px 5px;
+    white-space: normal;
+  }
+  .sim .me-nm small { flex-basis: 100%; }
+
+  .sim :is(.mk-cx p, .mk-mini b) {
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+  .sim .mk-c.resp .mk-cr { max-height: 7em; }
+  .sim .pe-cn { display: block; padding-right: .65em; white-space: normal; }
+}

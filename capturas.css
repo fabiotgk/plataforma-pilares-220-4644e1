@@ -1,0 +1,152 @@
+.shot-grid > *, .trio > *, .nr1g > *, .shot .note > div, .frame .bar span { min-width: 0; }
+
+.frame .bar:has(.captura-abrir) {
+  height: auto;
+  min-height: 34px;
+  padding-block: 3px;
+}
+
+.frame .captura-abrir,
+.captura-dialog button {
+  border: 1px solid rgba(234, 208, 143, .5);
+  border-radius: 8px;
+  color: var(--gold-lt);
+  background: #192c49;
+  font: 600 1rem 'Archivo', sans-serif;
+  cursor: pointer;
+}
+
+.frame .captura-abrir {
+  flex: none;
+  margin-left: auto;
+  padding: 3px 10px;
+  font-size: clamp(14px, 1.05vw, 20px);
+}
+
+.frame .captura-abrir:hover,
+.captura-dialog button:hover:enabled { background: #2c405e; }
+.frame .view:has(.zoomer > img) { cursor: zoom-in; }
+.captura-abrir:focus-visible,
+.captura-dialog :focus-visible,
+.shot .note:focus-visible { outline: 3px solid var(--gold-lt); outline-offset: -3px; }
+
+.shot .note h3 { font-size: clamp(18px, 1.55vw, 32px); }
+.shot .note p, .shot .ganho p {
+  color: #e4ebf6;
+  font-size: clamp(16px, 1.44vw, 29px);
+  font-weight: 400;
+  line-height: 1.32;
+}
+.shot .ganho .q { font-size: clamp(13px, 1vw, 20px); }
+.shot .note .nn, .shot .spot b {
+  width: clamp(28px, 2.15vw, 44px);
+  height: clamp(28px, 2.15vw, 44px);
+  font-size: clamp(16px, 1.3vw, 26px);
+}
+
+@media (min-width: 981px) {
+  .cover .hero {
+    /* Reserva espaço entre as duas fileiras de indicadores em telas largas. */
+    --largura-painel: min(44vw, max(180px, calc(110vh - 20vw)));
+    width: var(--largura-painel);
+    right: calc(26vw - var(--largura-painel) / 2);
+  }
+  .slide .trio { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .trio .st:not(.on) .captura-abrir { visibility: hidden; }
+  .shot .shot-grid {
+    grid-template-columns: minmax(0, min(65%, calc((67vh - 34px) * 1.6))) minmax(0, 1fr);
+    align-items: start;
+    gap: clamp(16px, 2vw, 42px);
+  }
+
+  .shot .notes { gap: clamp(4px, .75vh, 9px); }
+  .shot .note {
+    opacity: 1;
+    transform: none;
+    pointer-events: auto;
+    align-items: center;
+    padding: clamp(4px, .7vh, 12px) clamp(8px, 1vw, 18px);
+  }
+  .shot .note h3 { margin: 0; }
+  .shot .note.cur { align-items: flex-start; background: #283449; }
+  .shot .note.cur p { margin-top: .28em; }
+  .shot .note:not(.cur) p { display: none; }
+}
+
+@media (max-width: 980px) {
+  .slide .shot-grid, .slide .trio, .slide .nr1g { grid-template-columns: minmax(0, 1fr); }
+  .trio .st { pointer-events: auto; }
+  .frame .captura-abrir { min-height: 36px; }
+  .shot .note { cursor: default; }
+  .shot .spot b { width: 22px; height: 22px; font-size: 13px; }
+  .shot .spot[data-step="2"] b { left: 28%; }
+}
+
+/* A moldura usa a mesma proporção da imagem, inclusive durante a ampliação. */
+.captura-dialog {
+  position: fixed;
+  inset: 0;
+  margin: auto;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  max-height: none;
+  padding: clamp(8px, 1.15vw, 24px);
+  border: 0;
+  background: #0a1426;
+  color: var(--paper);
+}
+.captura-dialog::backdrop { background: #0a1426; }
+.captura-dialog[open] {
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr);
+  gap: clamp(8px, 1vh, 16px);
+}
+.captura-cabecalho {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 1em;
+  flex-wrap: wrap;
+}
+.captura-legenda {
+  flex: 1 1 20em;
+  font-size: clamp(17px, 1.6vw, 32px);
+  line-height: 1.25;
+}
+.captura-legenda strong { color: var(--gold-lt); }
+.captura-comandos { display: flex; gap: 6px; align-items: center; }
+.captura-dialog button {
+  min-width: 44px;
+  min-height: 44px;
+  padding: 4px 12px;
+  font-size: clamp(16px, 1.25vw, 24px);
+}
+.captura-dialog button:disabled { opacity: .45; cursor: default; }
+.captura-dialog output {
+  min-width: 4.2em;
+  text-align: center;
+  font: 500 clamp(15px, 1.12vw, 22px) 'IBM Plex Mono', monospace;
+}
+.captura-palco {
+  overflow: auto;
+  overscroll-behavior: contain;
+  display: flex;
+  background: #050c18;
+  border: 1px solid #465775;
+  border-radius: 8px;
+  direction: ltr;
+}
+.captura-palco[data-movivel] { cursor: grab; }
+.captura-palco[data-arrastando] { cursor: grabbing; user-select: none; }
+.captura-imagem { position: relative; margin: auto; flex: none; }
+.captura-imagem > img { width: 100%; height: 100%; display: block; }
+.captura-imagem img { user-select: none; -webkit-user-drag: none; }
+.captura-imagem .brandfix img { height: auto; }
+.captura-alvo {
+  position: absolute;
+  border: 3px solid #f8cc65;
+  border-radius: 6px;
+  box-shadow: 0 0 0 1px #332400;
+  pointer-events: none;
+}
